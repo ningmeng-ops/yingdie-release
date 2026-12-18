@@ -11,6 +11,9 @@
 
 安装包在右侧 **Releases** 里下载（点最新那条，Assets 展开即可看到两个文件）。
 
+> **下载慢？** GitHub 的下载节点在国内经常只有几 KB/s 甚至断流。安卓包可以直接用我们自己的服务器中转下载：
+> `https://mengdie-api.onrender.com/dl/apk` （实测 2MB/s 左右，14MB 的包几秒下完）
+
 ---
 
 ## 一、安装
