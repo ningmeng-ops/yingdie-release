@@ -13,6 +13,8 @@
 
 ---
 ##使用说明
+当前只支持夸克、UC、迅雷、种子磁力
+<img width="1348" height="2397" alt="36b2b1cb82f27a15e89659f99e14c416" src="https://github.com/user-attachments/assets/1e350490-76a1-4570-9f25-8bb5cdde8bbe" />
 
 ## 一、安装
 
